@@ -207,7 +207,7 @@ This is the fifth article in a series on neuro-symbolic fraud detection:
 1. [Hybrid Neuro-Symbolic Fraud Detection: Guiding Neural Networks with Domain Rules](https://towardsdatascience.com/hybrid-neuro-symbolic-fraud-detection-guiding-neural-networks-with-domain-rules/)
 2. [How a Neural Network Learned Its Own Fraud Rules](https://towardsdatascience.com/how-a-neural-network-learned-its-own-fraud-rules-a-neuro-symbolic-ai-experiment/)
 3. [Neuro-Symbolic Fraud Detection: Catching Concept Drift Before F1 Drops (Label-Free)](https://towardsdatascience.com/neuro-symbolic-fraud-detection-catching-concept-drift-before-f1-drops-label-free/)
-4. Self-Healing Neural Networks in PyTorch: Fix Model Drift in Real Time Without Retraining (under editorial review)
+4. Self-Healing Neural Networks in PyTorch: Fix Model Drift in Real Time Without Retraining 
 5. When SHAP Becomes a Bottleneck: A Neuro-Symbolic XAI Model for Real-Time Fraud Detection — this repository
 
 ---
